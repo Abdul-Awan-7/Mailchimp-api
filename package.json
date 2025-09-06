@@ -1,0 +1,17 @@
+{
+  "name": "api-post",
+  "version": "1.0.0",
+  "description": "This is a api request to add the members in the mailchimp",
+  "license": "ISC",
+  "author": "Abdul Awan",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "request": "^2.88.2"
+  }
+}

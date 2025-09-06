@@ -1,0 +1,193 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f7; /* Apple light gray background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #1d1d1f; /* Apple system text color */
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+/* Card (used for signup form and status messages) */
+.form-box,
+.status-box {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(30px);
+  border-radius: 20px;
+  padding: 45px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+  animation: fadeIn 0.8s ease forwards;
+  transform: translateY(20px);
+  opacity: 0;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+@keyframes fadeIn {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Heading */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #6e6e73;
+  margin-bottom: 35px;
+}
+
+/* Inputs */
+.input-row {
+  display: flex;
+  gap: 15px;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 28px;
+  flex: 1;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 12px;
+  border: 1px solid #d2d2d7;
+  background: #fff;
+  border-radius: 12px;
+  font-size: 1rem;
+  color: #1d1d1f;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.input-group input:focus {
+  border-color: #007aff; /* Apple blue accent */
+  box-shadow: 0 0 0 3px rgba(0,122,255,0.15);
+}
+
+.input-group label {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  font-size: 0.9rem;
+  color: #6e6e73;
+  pointer-events: none;
+  transition: 0.25s ease all;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label {
+  top: -8px;
+  font-size: 0.75rem;
+  color: #007aff;
+  background: #fff;
+  padding: 0 6px;
+  border-radius: 4px;
+}
+
+/* Checkbox */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #1d1d1f;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #007aff; /* Apple accent */
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 14px;
+  background: #007aff; /* Apple system blue */
+  border: none;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,122,255,0.3);
+}
+
+.btn:hover {
+  background: #006be6;
+  box-shadow: 0 6px 16px rgba(0,122,255,0.4);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* Footer Link */
+.login-link {
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #6e6e73;
+}
+
+.login-link a {
+  color: #007aff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* ✅ Success & Failure Boxes */
+.status-box.success h1 {
+  color: #28a745; /* Apple-style green */
+}
+
+.status-box.failure h1 {
+  color: #ff3b30; /* Apple-style red */
+}
+
+.status-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.status-box p {
+  margin: 18px 0 25px;
+  font-size: 1rem;
+  color: #6e6e73;
+  line-height: 1.4;
+  max-width: 320px;
+}
+

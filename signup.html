@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <h1>Create Your Account</h1>
+      <p class="subtitle">Join us today for a seamless experience</p>
+      <form action="/" method="post">
+        <div class="input-row">
+          <div class="input-group half">
+            <input type="text" name="firstname" required>
+            <label>First Name</label>
+          </div>
+          <div class="input-group half">
+            <input type="text" name="lastname" required>
+            <label>Last Name</label>
+          </div>
+        </div>
+        <div class="input-group">
+          <input type="email" name="email" required>
+          <label>Email Address</label>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="remember" name="remember">
+          <label for="remember">Remember Me</label>
+        </div>
+        <button type="submit" class="btn">Sign Up</button>
+        <p class="login-link">Already have an account? <a href="#">Log in</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
