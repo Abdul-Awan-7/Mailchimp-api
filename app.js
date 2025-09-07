@@ -30,11 +30,11 @@ app.post('/', function (req, res) {
     }
     const jsonData = JSON.stringify(data)
 
-    const url = "https://us12.api.mailchimp.com/3.0/lists/1ccdacd1e3"
+    const url = "https://usX.api.mailchimp.com/3.0/lists/your list id"
 
     const option = {
         method: "POST",
-        auth: "anystring:45f576229ad9e81697c8fa5699c5dc56-us12"
+        auth: "anystring:your api key"
     }
 
 
@@ -57,6 +57,5 @@ app.post('/', function (req, res) {
 app.listen(3000, function () {
     console.log("Server is up and running at 3000")
 })
-//45f576229ad9e81697c8fa5699c5dc56-us12
-//1ccdacd1e3
-//https://us12.api.mailchimp.com/3.0/lists/1ccdacd1e3'
+
+//https://usX.api.mailchimp.com/3.0/lists/1ccdacd1e3'
